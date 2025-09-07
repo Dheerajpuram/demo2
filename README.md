@@ -1,4 +1,4 @@
-supabase setup file is listed below.
+# supabase setup file is listed below.
 # 🚀 Telecom Device Management System
 
 A comprehensive web application for managing telecom devices, locations, utilization logs, and system alerts. Built with React, TypeScript, PostgreSQL, and Express.js.
@@ -313,7 +313,7 @@ For support and questions:
 - Dashboard and analytics
 - Alert system
 
-##supabase setup
+## supabase setup
 # 🚀 Supabase Setup Guide
 
 This guide explains how to set up Supabase for your Telecom Device Management System when you're ready to switch from PostgreSQL to Supabase.
